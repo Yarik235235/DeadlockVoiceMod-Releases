@@ -1,2 +1,2 @@
-# DeadlockVoiceMod-Releases
-Официальные установщики и обновления Deadlock Voice Mod для Windows.
+# Boundless Deadlock
+Официальная репа мода для Deadlock - Boundless
